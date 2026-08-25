@@ -1,0 +1,14 @@
+name: Torchlight
+version: '${version}'
+main: dev.torchlight.TorchlightPlugin
+api-version: '1.21'
+description: Server-side dynamic lights - held torches and lanterns light your way. No client mod needed.
+commands:
+  torchlight:
+    description: Toggle or reload Torchlight
+    aliases: [tl]
+permissions:
+  torchlight.use:
+    default: true
+  torchlight.reload:
+    default: op

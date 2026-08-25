@@ -1,0 +1,19 @@
+# Torchlight configuration
+# Items that emit light while held (main or off hand), with their light level (1-15)
+items:
+  TORCH: 14
+  SOUL_TORCH: 10
+  LANTERN: 15
+  SOUL_LANTERN: 10
+  GLOWSTONE: 15
+  SHROOMLIGHT: 15
+  CAMPFIRE: 15
+  REDSTONE_TORCH: 7
+  GLOW_BERRIES: 8
+  AMETHYST_CLUSTER: 5
+# Also light up when the item is dropped on the ground
+dropped-items: true
+# Ticks between updates (2 = smooth, higher = less load)
+update-interval: 2
+# Worlds where Torchlight is disabled
+disabled-worlds: []
